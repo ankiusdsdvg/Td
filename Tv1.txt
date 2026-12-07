@@ -1,2 +1,2 @@
-https://innovation-lat-routers-rocks.trycloudflare.com
+https://daily-devel-pediatric-hidden.trycloudflare.com
 http://192.168.1.5:5000
