@@ -1,2 +1,2 @@
-https://jean-analyses-twist-validation.trycloudflare.com
+https://trance-tested-indiana-sic.trycloudflare.com
 http://192.168.1.7:5000
