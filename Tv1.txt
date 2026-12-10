@@ -1,2 +1,2 @@
-https://dvds-premises-chances-sep.trycloudflare.com
+https://usa-platforms-caribbean-ozone.trycloudflare.com
 http://192.168.1.7:5000
