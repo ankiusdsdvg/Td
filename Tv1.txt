@@ -1,2 +1,2 @@
-https://chester-hitting-priest-requirements.trycloudflare.com
+https://lan-cosmetic-units-fixtures.trycloudflare.com
 http://192.168.1.10:5000
