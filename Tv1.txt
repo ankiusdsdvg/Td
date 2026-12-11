@@ -1,2 +1,2 @@
-https://sink-mixing-raised-man.trycloudflare.com
-http://192.168.1.7:5000
+https://arizona-exclude-translations-context.trycloudflare.com
+http://192.168.1.10:5000
