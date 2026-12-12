@@ -1,2 +1,2 @@
-https://nobody-extraction-rights-duncan.trycloudflare.com
-http://192.168.1.10:5000
+https://less-marvel-serving-gardening.trycloudflare.com
+http://192.168.1.7:5000
