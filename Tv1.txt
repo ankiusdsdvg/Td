@@ -1,1 +1,2 @@
-https://api.trycloudflare.com
+https://soil-fireplace-compare-trainers.trycloudflare.com
+http://192.168.1.2:5000
