@@ -1,2 +1,2 @@
-https://quarterly-warehouse-petite-eugene.trycloudflare.com
+https://refine-cedar-testament-expression.trycloudflare.com
 http://192.168.137.242:5000
